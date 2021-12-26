@@ -23,14 +23,14 @@ Nous avons vraiment travaillé en équipe, la preuve en est, nous sommes un des 
 
 Ce test nous permet de vérifier :
  
-- que le nombre de lignes en réponse à la requête /news avec comme paramètre le code du pays, en l'occurence *'fr'*, est de 10
+- que le nombre de lignes en réponse à la requête /news avec comme paramètre le code du pays, ici en l'occurence *'fr'*, est de 10
 
-- que le nombre de lignes en réponse à la requête /news avec comme paramètre le sujet de l'actualité souhaitée, en l'occurence *"tennis"*, est de 10
+- que le nombre de lignes en réponse à la requête /news avec comme paramètre le sujet de l'actualité souhaitée, ici en l'occurence *"tennis"*, est de 10
 
-- que la requête /news avec comme paramètre une chaine de caractères ne correspondant à rien, en l'occurence *'qshgnhyrqETVUHQSUUQETUNDol'*, renvoie bien le message 
+- que la requête /news avec comme paramètre une chaine de caractères ne correspondant à rien, ici en l'occurence *'qshgnhyrqETVUHQSUUQETUNDol'*, renvoie bien le message 
 > "Désolé nous n'avons pas trouvé d'article en français pour le pays ou le sujet sélectionné"
 
-- que la requête /news avec comme paramètre un code pays ne correspondant à aucun code existant, en l'occurence *'af'*, renvoie bien le message
+- que la requête /news avec comme paramètre un code pays ne correspondant à aucun code existant, ici en l'occurence *'af'*, renvoie bien le message
 > "Désolé nous n'avons pas trouvé d'article en français pour le pays ou le sujet sélectionné"
 
 - que la requête /news avec un paramètre correct mais un lien api corrompu renvoie bien le message 
@@ -43,17 +43,17 @@ Ce test nous permet de vérifier :
 
 Ce test nous permet de vérifier : 
 
-- la correspondance de l'itinéraire *Lln-Ottignies* demandé et passé en paramètre de la requête /itinerary, avec l'adresse https renvoyée par la requête. En cas de non-correspondance, on aura le message 
+- la correspondance de l'itinéraire **_Lln-Ottignies_** passé en paramètre de la requête /itinerary, avec l'adresse https renvoyée par la requête. En cas de non-correspondance, on aura le message : 
 > Mauvais lien
  
-- la correspondance de l'itinéraire *Bruxelles-Namur* demandé et passé en paramètre de la requête /itinerary, avec l'adresse https renvoyée par la requête. En cas de non-correspondance, on aura le message
+- la correspondance de l'itinéraire **_Bruxelles-Namur_** passé en paramètre de la requête /itinerary, avec l'adresse https renvoyée par la requête. En cas de non-correspondance, on aura le message : 
 > Mauvais lien
 
 ### **test_process_request**
 
 Ce test nous permet de vérifier : 
 
-- que la valeur de retour de cette requête avec comme paramètres des longitudes et des latitudes est bien **None**
+- que la valeur de retour de cette requête, avec comme paramètres des longitudes et des latitudes, est bien **None**
 
 
 ## Test Module Cine
@@ -62,18 +62,18 @@ Ce test nous permet de vérifier :
 
 Ce test nous permet de vérifier : 
 
-- la correspondance de l'adresse demandée dans la requête /cine avec la valeur par défaut *Lln*, avec l'adresse https renvoyée par la requête.
-En cas de non-correspondance, on aura le message 
+- la correspondance de l'adresse demandée dans la requête /cine avec la valeur par défaut **_Lln_**, avec l'adresse https renvoyée par la requête.
+En cas de non-correspondance, on aura le message : 
 > Mauvais lien
 
 - la correspondance de l'adresse demandée dans la requête /cine et la ville de Namur en paramètre, avec l'adresse https renvoyée par la requête.
-En cas de non-correspondance, on aura le message 
+En cas de non-correspondance, on aura le message : 
 > Mauvais lien
 
 ### **test_get_cine**
 
 Ce test nous permet de vérifier : 
 
-- la levée d'une erreur *"Can't fetch Cinema"* si le paramètre de la requête /cine, en l'occurence ici *"patate"*, ne correspond à aucune ville
+- la levée d'une erreur **_'Can't fetch Cinema'_** si le paramètre de la requête /cine, en l'occurence ici **_'patate'_**, ne correspond à aucune ville
 
 - la longueur de la chaine de caractère reçue en retour à la requête /cine avec le paramètre Rixensart est bien de 76 caractères 
