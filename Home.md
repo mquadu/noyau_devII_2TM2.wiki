@@ -43,10 +43,10 @@ Ce test nous permet de vérifier :
 
 Ce test nous permet de vérifier : 
 
-- la correspondance de l'itinéraire **_Lln-Ottignies_** passé en paramètre de la requête /itinerary, avec l'adresse https renvoyée par la requête. En cas de non-correspondance, on aura le message : 
+- la correspondance de l'itinéraire **_Lln-Ottignies_** passé en paramètre de la requête /itinerary, avec l'adresse https renvoyée par la requête. En cas de non-réponse, on aura le message : 
 > Mauvais lien
  
-- la correspondance de l'itinéraire **_Bruxelles-Namur_** passé en paramètre de la requête /itinerary, avec l'adresse https renvoyée par la requête. En cas de non-correspondance, on aura le message : 
+- la correspondance de l'itinéraire **_Bruxelles-Namur_** passé en paramètre de la requête /itinerary, avec l'adresse https renvoyée par la requête. En cas de non-réponse, on aura le message : 
 > Mauvais lien
 
 ### **test_process_request**
@@ -63,11 +63,11 @@ Ce test nous permet de vérifier :
 Ce test nous permet de vérifier : 
 
 - la correspondance de l'adresse demandée dans la requête /cine avec la valeur par défaut **_Lln_**, avec l'adresse https renvoyée par la requête.
-En cas de non-correspondance, on aura le message : 
+En cas de non-réponse, on aura le message : 
 > Mauvais lien
 
 - la correspondance de l'adresse demandée dans la requête /cine et la ville de **_Namur_** en paramètre, avec l'adresse https renvoyée par la requête.
-En cas de non-correspondance, on aura le message : 
+En cas de non-réponse, on aura le message : 
 > Mauvais lien
 
 ### **test_get_cine**
