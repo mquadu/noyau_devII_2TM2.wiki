@@ -19,7 +19,7 @@ Nous avons vraiment travaillé en équipe, la preuve en est, nous sommes un des 
 
 ## Test Module News
 
-####**test_get_news**
+###**test_get_news**
 
 Ce test nous permet de vérifier :
  
@@ -39,7 +39,7 @@ Ce test nous permet de vérifier :
 
 ## Test Module Itinerary
 
-####**test_url_origin**
+###**test_url_origin**
 
 Ce test nous permet de vérifier : 
 
@@ -49,7 +49,7 @@ Ce test nous permet de vérifier :
 - la correspondance de l'itinéraire *Bruxelles-Namur* demandé et passé en paramètre de la requête /itinerary, avec l'adresse https renvoyée par la requête. En cas de non-correspondance, on aura le message
 > Mauvais lien
 
-####**test_process_request**
+###**test_process_request**
 
 Ce test nous permet de vérifier : 
 
@@ -58,7 +58,7 @@ Ce test nous permet de vérifier :
 
 ## Test Module Cine
 
-####**test_url**
+###**test_url**
 
 Ce test nous permet de vérifier : 
 
@@ -70,7 +70,7 @@ En cas de non-correspondance, on aura le message
 En cas de non-correspondance, on aura le message 
 > Mauvais lien
 
-####**test_get_cine**
+###**test_get_cine**
 
 Ce test nous permet de vérifier : 
 
