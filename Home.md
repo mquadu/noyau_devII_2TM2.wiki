@@ -93,5 +93,5 @@ Ce test nous permet de vérifier :
 | bot       | 58 % lines covered   |
 
 De manière globale, 100% des fichiers ont été testés et 85 % des lignes sont couvertes
-Le résultat est concluant. Les 15% restants viennent du module bot car tous les if n'ont pas été testés, cela fera partie des améliorations futures.
+Le résultat est concluant. Les 15% restants viennent du module bot car tous les conditions n'ont pas été testées, cela fera partie des améliorations futures.
 
