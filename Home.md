@@ -88,8 +88,9 @@ Ce test nous permet de vérifier :
 | news      | 100 % lines covered  |
 | request   | 92 % lines covered   |
 | resto     | 93 % lines covered   |
-| opinion   | 35 % lines covered   |
+| opinion   | 97 % lines covered   |
 | weather   | 96 % lines covered   |
+| bot       | 50 % lines covered   |
 
-De manière globale, 100% des fichiers ont été testés et 78 % des lignes sont couvertes
+De manière globale, 100% des fichiers ont été testés et 84 % des lignes sont couvertes
 
