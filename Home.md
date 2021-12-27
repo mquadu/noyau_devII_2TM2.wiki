@@ -90,7 +90,8 @@ Ce test nous permet de vérifier :
 | resto     | 93 % lines covered   |
 | opinion   | 97 % lines covered   |
 | weather   | 96 % lines covered   |
-| bot       | 50 % lines covered   |
+| bot       | 58 % lines covered   |
 
-De manière globale, 100% des fichiers ont été testés et 84 % des lignes sont couvertes
+De manière globale, 100% des fichiers ont été testés et 85 % des lignes sont couvertes
+Le résultat est concluant. Les 15% restants viennent du module bot car tous les if n'ont pas été testés, cela fera partie des améliorations futures.
 
