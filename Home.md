@@ -39,7 +39,7 @@ Ce test nous permet de vérifier :
 
 ## Test Module Itinerary
 
-### **test_url_origin**
+### **test_url_address_origin**
 
 Ce test nous permet de vérifier : 
 
@@ -77,3 +77,19 @@ Ce test nous permet de vérifier :
 - la levée d'une erreur **_'Can't fetch Cinema'_** si le paramètre de la requête /cine, en l'occurence ici **_'patate'_**, ne correspond à aucune ville
 
 - la longueur de la chaine de caractère reçue en retour à la requête /cine avec le paramètre **_Rixensart_** est bien de 76 caractères 
+
+
+# Taux de couverture des tests
+
+|  Modules  | Couverture des tests |
+|  -------  | -------------------- |
+| cine      | 93 % lines covered   |
+| itinerary | 100 % lines covered  |
+| news      | 100 % lines covered  |
+| request   | 92 % lines covered   |
+| resto     | 93 % lines covered   |
+| opinion   | 35 % lines covered   |
+| weather   | 96 % lines covered   |
+
+De manière globale, 100% des fichiers ont été testés et 78 % des lignes sont couvertes
+
